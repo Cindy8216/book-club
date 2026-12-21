@@ -71,7 +71,7 @@
   .hero-art video{ display:block; width:100%; height:auto; aspect-ratio:1024/572; border-radius:10px; box-shadow:var(--card-shadow); }
 
   .list{ display:flex; flex-direction:column; gap:1rem; margin-bottom:3.4rem; }
-  a.entry{
+  a.entry, .entry.soon{
     display:grid;
     grid-template-columns:auto 1fr auto;
     align-items:center;
@@ -97,6 +97,7 @@
   .entry .book-title{ font-family:"Noto Serif TC",serif; font-weight:700; font-size:1.05rem; color:var(--ink); }
   .entry .book-author{ font-size:0.85rem; color:var(--ink-soft); }
   .entry .go{ color:var(--indigo); font-size:1.2rem; }
+  .entry.soon .go{ font-size:0.78rem; color:var(--ink-soft); border:1px dashed var(--line-strong); border-radius:999px; padding:0.15rem 0.6rem; white-space:nowrap; }
 
   /* ---------- About sections (moved here from the first guide) ---------- */
   .about{ padding-top:2.8rem; border-top:2px solid var(--line-strong); }
@@ -146,8 +147,24 @@
   </header>
 
   <div class="list">
-    <a class="entry" href="guides/2027-01/">
+    <div class="entry soon">
       <span class="month">2027 · 01</span>
+      <span class="titles">
+        <div class="book-title">彼岸花盛開之島</div>
+        <div class="book-author">李琴峰</div>
+      </span>
+      <span class="go">準備中</span>
+    </div>
+    <div class="entry soon">
+      <span class="month">2027 · 01</span>
+      <span class="titles">
+        <div class="book-title">挪威的森林</div>
+        <div class="book-author">村上春樹</div>
+      </span>
+      <span class="go">準備中</span>
+    </div>
+    <a class="entry" href="guides/2026-12b/">
+      <span class="month">2026 · 12</span>
       <span class="titles">
         <div class="book-title">鬼地方</div>
         <div class="book-author">陳思宏</div>
